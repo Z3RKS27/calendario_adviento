@@ -1,0 +1,357 @@
+export type StampVariant = "cream-red" | "berry" | "rose" | "crimson";
+
+export interface AdventDay {
+  id: number;
+  day: number;
+  date: string; // Formato "YYYY-MM-DD"
+  title: string;
+  tag: string;
+  stamp: StampVariant;
+  message: string;
+  quote?: string;
+  imageUrl?: string;
+  linkUrl?: string;
+  linkLabel?: string;
+}
+
+export const WHATSAPP_NUMBER = "5219687443862";
+
+export const ADVENT_DAYS: AdventDay[] = [
+  {
+    id: 1,
+    day: 1,
+    date: "2026-12-01",
+    title: "El porqué de este calendario",
+    tag: "Apertura",
+    stamp: "crimson",
+    message:
+      "Quise hacer este calendario para ti Emi, porque a pesar de la distancia quiero que sea un mes especial, no solo por el nacimiento de Jesús, que es lo verdaderamente importante, pero también quiero que cada día sea especial para ti y recuerdes que eres una persona muy importante para mí. Espero que te guste.",
+    quote: "Doy gracias a mi Dios siempre que me acuerdo de ti. — Filipenses 1:3",
+  },
+  {
+    id: 2,
+    day: 2,
+    date: "2026-12-02",
+    title: "Recuerdo a",
+    tag: "Música",
+    stamp: "cream-red",
+    message:
+      "Sabes que esta canción me recuerda a la primera vez que tocamos juntos. Cada vez que la escucho vuelvo a ese momento. Espero que la puedas escuchar.",
+    linkUrl: "https://open.spotify.com/intl-es/track/1icI9DwXenCxETMEYV0RqP?si=9c0a080b9c794f1e",
+    linkLabel: "Abrir en Spotify",
+  },
+  {
+    id: 3,
+    day: 3,
+    date: "2026-12-03",
+    title: "Más allá de las luces",
+    tag: "Navidad",
+    stamp: "berry",
+    message:
+      "Esta canción es una de mi favoritas para esta temporada y me gustaría que la escuches. Lo más bonito de estas fechas es recordar que Dios vino a nuestro encuentro en Jesús para darnos esperanza.",
+    linkUrl: "https://open.spotify.com/intl-es/track/3lqtmblHcM8l8mcwMFWb3V?si=fc40db1a17244895",
+    linkLabel: "Abrir en Spotify",
+  },
+  {
+    id: 4,
+    day: 4,
+    date: "2026-12-04",
+    title: "Lo que admiro de ti",
+    tag: "Cariño",
+    stamp: "rose",
+    message:
+      "Admiro mucho tu corazón, tu sencillez, la forma en la que sirves, te acercas a Dios y la manera en que reflejas su amor a todas las personas.",
+    quote: "Por encima de todo, vístanse de amor, que es el vínculo perfecto. — Colosenses 3:14",
+  },
+  {
+    id: 5,
+    day: 5,
+    date: "2026-12-05",
+    title: "Haciendo espacio en el corazón",
+    tag: "Adviento",
+    stamp: "cream-red",
+    message:
+      "En el Adviento recordamos cómo el pueblo esperaba la llegada del Salvador. En medio de las prisas de diciembre, ¿qué te gustaría pedirle a Dios para preparar tu corazón esta Navidad?",
+  },
+  {
+    id: 6,
+    day: 6,
+    date: "2026-12-06",
+    title: "Domingo de Adviento",
+    tag: "Reflexion",
+    stamp: "berry",
+    message:
+      "Hoy es el segundo domingo de Adviento. El nacimiento de Jesús fue el destello de paz que atravesó las tinieblas y nosotros esperamos el regreso de Cristo para que su paz reine en todo el mundo. Dios te bendiga.",
+    quote: "Gloria a Dios en las alturas, y en la tierra paz a los que gozan de su buena voluntad. — Lucas 2:14",
+  },
+  {
+    id: 7,
+    day: 7,
+    date: "2026-12-07",
+    title: "Pregunta del día",
+    tag: "Plática",
+    stamp: "crimson",
+    message:
+      "Si pudieras teletransportarte ahorita mismo a cualquier lugar para pasar la tarde, ¿a dónde irías?",
+  },
+  {
+    id: 8,
+    day: 8,
+    date: "2026-12-08",
+    title: "Una oración por ti",
+    tag: "Fe",
+    stamp: "rose",
+    message:
+      "Hoy le pido a Dios que te dé paz, alegría y que cuide cada paso de tu semana.",
+    quote: "Jehová te bendiga, y te guarde. — Números 6:24",
+  },
+  {
+    id: 9,
+    day: 9,
+    date: "2026-12-09",
+    title: "Alabanza que me da paz",
+    tag: "Música",
+    stamp: "cream-red",
+    message:
+      "Cuando escucho este canto me acuerdo de ti y de pedirle a Dios por nuestro camino.",
+    linkUrl: "https://open.spotify.com/",
+    linkLabel: "Abrir en Spotify",
+  },
+  {
+    id: 10,
+    day: 10,
+    date: "2026-12-10",
+    title: "Plan a distancia",
+    tag: "Dinámica",
+    stamp: "crimson",
+    message:
+      "Hoy nos toca ver la misma película o serie en la noche y comentarla juntos por mensaje o llamada.",
+  },
+  {
+    id: 11,
+    day: 11,
+    date: "2026-12-11",
+    title: "Tres pequeños detalles",
+    tag: "Detalle",
+    stamp: "berry",
+    message:
+      "1) Tu sonrisa cuando algo te causa gracia.\n2) Lo auténtica que eres.\n3) Cómo logras que el tiempo pase volando cuando platicamos.",
+  },
+  {
+    id: 12,
+    day: 12,
+    date: "2026-12-12",
+    title: "Anécdota que me saca una sonrisa",
+    tag: "Recuerdo",
+    stamp: "rose",
+    message:
+      "Todavía me da risa cuando recordamos nuestras pláticas de último minuto. Qué bonito es tener tanta confianza contigo.",
+  },
+  {
+    id: 13,
+    day: 13,
+    date: "2026-12-13",
+    title: "Audio de 20 segundos",
+    tag: "Reto del día",
+    stamp: "cream-red",
+    message:
+      "Reto de hoy: mándame una nota de voz de 20 segundos contándome qué fue lo mejor de tu semana.",
+  },
+  {
+    id: 14,
+    day: 14,
+    date: "2026-12-14",
+    title: "Vale especial #2",
+    tag: "Cupón",
+    stamp: "crimson",
+    message:
+      "Vale por elegir tú el plan completo de nuestra próxima salida. Hoy tú decides.",
+  },
+  {
+    id: 15,
+    day: 15,
+    date: "2026-12-15",
+    title: "Solo quería recordarte",
+    tag: "Cariño",
+    stamp: "berry",
+    message:
+      "No necesitas hacer nada extraordinario para que me importes; me encanta conocerte tal como eres.",
+  },
+  {
+    id: 16,
+    day: 16,
+    date: "2026-12-16",
+    title: "Nuestra canción de diciembre",
+    tag: "Playlist",
+    stamp: "rose",
+    message:
+      "Te dejo este espacio para que me digas qué canción no puede faltar en nuestro diciembre.",
+    linkUrl: "https://open.spotify.com/",
+    linkLabel: "Abrir en Spotify",
+  },
+  {
+    id: 17,
+    day: 17,
+    date: "2026-12-17",
+    title: "Mirando este 2026",
+    tag: "Pregunta",
+    stamp: "cream-red",
+    message:
+      "¿Cuál ha sido uno de tus momentos favoritos de este año y qué esperas para cerrar bien diciembre?",
+  },
+  {
+    id: 18,
+    day: 18,
+    date: "2026-12-18",
+    title: "Caminar sin prisas",
+    tag: "Gratitud",
+    stamp: "crimson",
+    message:
+      "Gracias por la honestidad, por las conversaciones reales y por ir paso a paso poniendo todo en manos de Dios.",
+  },
+  {
+    id: 19,
+    day: 19,
+    date: "2026-12-19",
+    title: "Cara seria prohibida",
+    tag: "Reto del día",
+    stamp: "berry",
+    message:
+      "Reto de hoy: mándame una foto haciendo tu cara más seria posible sin reírte.",
+  },
+  {
+    id: 20,
+    day: 20,
+    date: "2026-12-20",
+    title: "Vale especial #3",
+    tag: "Cupón",
+    stamp: "rose",
+    message:
+      "Vale por una tarde de plática larga acompañada de tus dulces o antojos favoritos.",
+  },
+  {
+    id: 21,
+    day: 21,
+    date: "2026-12-21",
+    title: "Un momento clave",
+    tag: "Recuerdo",
+    stamp: "cream-red",
+    message:
+      "Mirando atrás, qué bueno que decidimos hablar claro y volver a darnos la oportunidad de seguir conociéndonos.",
+  },
+  {
+    id: 22,
+    day: 22,
+    date: "2026-12-22",
+    title: "Vibra navideña",
+    tag: "Música",
+    stamp: "crimson",
+    message:
+      "Ya casi llega Navidad y quería dejarte esta canción para acompañar tus días antes de Nochebuena.",
+    linkUrl: "https://open.spotify.com/",
+    linkLabel: "Abrir en Spotify",
+  },
+  {
+    id: 23,
+    day: 23,
+    date: "2026-12-23",
+    title: "A un paso de Navidad",
+    tag: "Carta corta",
+    stamp: "berry",
+    message:
+      "Eres la primera persona que realmente me gusta de verdad. Gracias por estos días, por tu cariño y por ser tan especial para mí.",
+  },
+  {
+    id: 24,
+    day: 24,
+    date: "2026-12-24",
+    title: "¡Feliz Nochebuena, Emi!",
+    tag: "Gran Cierre",
+    stamp: "crimson",
+    message:
+      "Llegamos al 24. Que Dios bendiga tu vida, tu familia y cada paso que des. Mi mejor regalo de este cierre de año fue conocerte.",
+    quote: "Que la paz de Dios guarde siempre tu corazón.",
+  },
+  {
+    id: 25,
+    day: 25,
+    date: "2026-12-25",
+    title: "¡Feliz Navidad, Emi!",
+    tag: "Gran Cierre",
+    stamp: "berry",
+    message:
+      "¡Feliz Navidad, Emi! Que esta celebración esté llena de amor, alegría y bendiciones.",
+    quote: "Que Dios te bendiga en este día tan especial y también a tu familia.",
+  },
+  {
+    id: 26,
+    day: 26,
+    date: "2026-12-26",
+    title: "Un respiro después de Navidad",
+    tag: "Detalle",
+    stamp: "crimson",
+    message:
+      "Espero que hayas disfrutado mucho la Navidad con tu familia. Aquí sigo cerquita de ti en cada día que pasa.",
+  },
+  {
+    id: 27,
+    day: 27,
+    date: "2026-12-27",
+    title: "Un mensaje de esperanza",
+    tag: "Reflexión",
+    stamp: "berry",
+    message:
+      "En medio de las incertidumbres, quiero recordarte que Dios siempre está con nosotros y que cada día es una nueva oportunidad para crecer y encontrar paz.",
+  },
+  {
+    id: 28,
+    day: 28,
+    date: "2026-12-28",
+    title: "Un detalle para ti",
+    tag: "Sorpresa",
+    stamp: "crimson",
+    message:
+      "Quería darte un detalle especial para ti, espero que te guste.",
+  },
+  {
+    id: 29,
+    day: 29,
+    date: "2026-12-29",
+    title: "Un mensaje de gratitud",
+    tag: "Agradecimiento",
+    stamp: "berry",
+    message:
+      "Quiero expresarte mi agradecimiento por todo lo que has hecho por mí. Eres una persona increíble y me alegra tener la oportunidad de conocerte.",
+  },
+  {
+    id: 30,
+    day: 30,
+    date: "2026-12-30",
+    title: "Un deseo para ti",
+    tag: "Deseo",
+    stamp: "crimson",
+    message:
+      "Quiero desearte lo mejor para este nuevo año. Que Dios te bendiga y te llene de amor y felicidad.",
+  },
+  {
+    id: 31,
+    day: 31,
+    date: "2026-12-31",
+    title: "Cierre del año",
+    tag: "Reflexión",
+    stamp: "crimson",
+    message:
+      "Como cerramos este año, quiero recordarte lo afortunado que me siento por tenerte en mi vida. Que Dios te bendiga en el nuevo año.",
+  },
+  {
+    id: 32,
+    day: 1,
+    date: "2027-01-01",
+    title: "¡Feliz Año Nuevo, Emi!",
+    tag: "Gran Cierre",
+    stamp: "crimson",
+    message:
+      "¡Feliz Año Nuevo, Emi! Que este nuevo año esté lleno de oportunidades, alegrías y bendiciones.",
+    quote: "Que Dios te acompañe en este nuevo año y te llene de paz y contento.",
+  },
+];

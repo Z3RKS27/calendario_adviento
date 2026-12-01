@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    background-color: #133527;
+    color: #fff9f2;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-script {
+  font-family: "Dancing Script", cursive;
+}
+
+/* Fondo verde navideño con motivo espaciado de pino y estrella (sin saturar) */
+.christmas-green-bg {
+  background-color: #143829;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(244, 185, 66, 0.12), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23f7dca0' stroke-opacity='0.11' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M38 22L40 27L45 27.5L41.2 30.8L42.3 35.5L38 33L33.7 35.5L34.8 30.8L31 27.5L36 27Z'/%3E%3Cpath d='M38 40L26 55H50L38 40Z'/%3E%3Cpath d='M38 49L23 68H53L38 49Z'/%3E%3Cpath d='M38 68V74'/%3E%3Cpath d='M118 106L119.6 110L124 110.4L120.6 113.3L121.6 117.5L118 115.2L114.4 117.5L115.4 113.3L112 110.4L116.4 110Z'/%3E%3Ccircle cx='118' cy='128' r='9'/%3E%3Cline x1='118' y1='115' x2='118' y2='119'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 160px 160px;
+}
+
+.stamp-border {
+  border-style: dashed;
+  border-width: 2px;
+}
+
+@keyframes gentle-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px) rotate(-1deg); }
+  75% { transform: translateX(5px) rotate(1deg); }
+}
+
+.animate-shake {
+  animation: gentle-shake 0.3s ease-in-out;
+}
+
+@keyframes card-pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-reveal {
+  opacity: 0;
+  animation: card-pop-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
