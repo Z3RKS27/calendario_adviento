@@ -113,8 +113,9 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Música",
     stamp: "cream-red",
     message:
-      "Cuando escucho este canto me acuerdo de ti y de pedirle a Dios por nuestro camino.",
-    linkUrl: "https://open.spotify.com/",
+      "Esta canción me recuerda que no importa lo que pase, Dios siempre está con nosotros y nos da paz. Espero que la escuches y te llene de paz.",
+    quote: "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús. — Filipenses 4:7",
+    linkUrl: "https://open.spotify.com/intl-es/track/7gpbAYziHjH1li6dyngvU5?si=58861a616a464011",
     linkLabel: "Abrir en Spotify",
   },
   {
