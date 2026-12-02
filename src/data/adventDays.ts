@@ -60,7 +60,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Cariño",
     stamp: "rose",
     message:
-      "Admiro mucho tu corazón, tu sencillez, la forma en la que sirves, te acercas a Dios y la manera en que reflejas su amor a todas las personas.",
+      "Admiro todo de ti, tu corazón, tu sencillez, la forma en la que sirves, como cada día te acercas a Dios y la manera en que reflejas su amor a todas las personas.",
     quote: "Por encima de todo, vístanse de amor, que es el vínculo perfecto. — Colosenses 3:14",
   },
   {
@@ -71,7 +71,8 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Adviento",
     stamp: "cream-red",
     message:
-      "En el Adviento recordamos cómo el pueblo esperaba la llegada del Salvador. En medio de las prisas de diciembre, ¿qué te gustaría pedirle a Dios para preparar tu corazón esta Navidad?",
+      "En el Adviento recordamos cómo el pueblo esperaba la llegada del Salvador. Está semana fue la semana de Esperanza en Adviento y nos invita a preparar nuestros corazones para recibir a Jesús. En medio de las prisas de diciembre, ¿qué te gustaría pedirle a Dios para preparar tu corazón esta Navidad?",
+    quote: "Manténganse alerta; permanezcan firmes en la fe; sean valientes y fuertes. — 1 Corintios 16:13",
   },
   {
     id: 6,
@@ -92,7 +93,8 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Plática",
     stamp: "crimson",
     message:
-      "Si pudieras teletransportarte ahorita mismo a cualquier lugar para pasar la tarde, ¿a dónde irías?",
+      "Sé que algo que siempre has querido es la paz de Dios en tu corazón y cada día Dios nos da la oportunidad de experimentar su paz. ¿Cómo has experimentado la paz de Dios en tu vida en estos últimos días?",
+    quote: "La paz de Dios, que sobrepasa todo entendimiento, guardará sus corazones y sus mentes en Cristo Jesús. — Filipenses 4:7",
   },
   {
     id: 8,
@@ -114,7 +116,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     stamp: "cream-red",
     message:
       "Esta canción me recuerda que no importa lo que pase, Dios siempre está con nosotros y nos da paz. Espero que la escuches y te llene de paz.",
-    quote: "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús. — Filipenses 4:7",
+    quote: "La paz les dejo; mi paz les doy. Yo no se la doy a ustedes como la da el mundo. — Juan 14:27",
     linkUrl: "https://open.spotify.com/intl-es/track/7gpbAYziHjH1li6dyngvU5?si=58861a616a464011",
     linkLabel: "Abrir en Spotify",
   },
