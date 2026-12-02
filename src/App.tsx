@@ -339,7 +339,7 @@ export default function App() {
           </p>
 
           <p className="text-xs md:text-sm text-[#e7f3ec]/90 mt-2 max-w-md mx-auto">
-            Cada día se va sumando una nueva card hasta recibir el año nuevo, con cariño de Zabdi.
+            Todos los días habrá algo diferente y especial para ti. Espero que disfrutes cada sorpresa y que este tiempo de Adviento te acerque más a Jesús.
           </p>
 
           <div className="mt-3.5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#a41623] border border-[#f7dca0]/45 text-[#fff9f2] text-xs font-medium shadow-sm">
