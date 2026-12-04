@@ -56,12 +56,12 @@ export const ADVENT_DAYS: AdventDay[] = [
     id: 4,
     day: 4,
     date: "2026-12-04",
-    title: "Lo que admiro de ti",
-    tag: "Cariño",
+    title: "Luz de adviento",
+    tag: "Esperanza",
     stamp: "rose",
     message:
-      "Admiro todo de ti, tu corazón, tu sencillez, la forma en la que sirves, como cada día te acercas a Dios y la manera en que reflejas su amor a todas las personas.",
-    quote: "Por encima de todo, vístanse de amor, que es el vínculo perfecto. — Colosenses 3:14",
+      "Adviento empieza recordándonos que Dios siempre cumple sus promesas, incluso cuando toca esperar. Mientras nos preparamos para celebrar la llegada de Jesús, le doy gracias a Dios por ti, por tu vida y le pido que llene tu corazón de esa misma esperanza y calma.",
+    quote: "Y el Dios de esperanza os llene de todo gozo y paz en el creer, para que abundéis en esperanza por el poder del Espíritu Santo. — Romanos 15:13",
   },
   {
     id: 5,
