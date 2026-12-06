@@ -82,8 +82,10 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Reflexion",
     stamp: "berry",
     message:
-      "Hoy es el segundo domingo de Adviento. El nacimiento de Jesús fue el destello de paz que atravesó las tinieblas y nosotros esperamos el regreso de Cristo para que su paz reine en todo el mundo. Dios te bendiga.",
+      "Hoy es el segundo domingo de Adviento. El nacimiento de Jesús fue el destello de paz que atravesó las tinieblas y nosotros esperamos el regreso de Cristo para que su paz reine en todo el mundo. Está canción me recuerda que aún en medio de las dificultades y que quizás muchas veces pueda llegar a pensar que estoy solo, Dios siempre está allí conmigo, me da de su paz y su gran amor. Dios te bendiga.",
     quote: "Gloria a Dios en las alturas, y en la tierra paz a los que gozan de su buena voluntad. — Lucas 2:14",
+    linkUrl: "https://open.spotify.com/intl-es/track/4kCC6cVfKMdpb9YkRVDl1S?si=4bf1cc654b844aea",
+    linkLabel: "Abrir en Spotify"
   },
   {
     id: 7,

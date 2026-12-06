@@ -520,7 +520,7 @@ export default function App() {
                 <iframe
                   src={spotifyEmbedUrl}
                   width="100%"
-                  height="152"
+                  height="80"
                   allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                   loading="lazy"
                   title={`Reproductor de ${selectedDay.title}`}
