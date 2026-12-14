@@ -167,11 +167,13 @@ export const ADVENT_DAYS: AdventDay[] = [
     id: 14,
     day: 14,
     date: "2026-12-14",
-    title: "Vale especial #2",
-    tag: "Cupón",
+    title: "Canción Especial",
+    tag: "Música",
     stamp: "crimson",
     message:
-      "Vale por elegir tú el plan completo de nuestra próxima salida. Hoy tú decides.",
+      "Esta canción es una de mis favoritas y me gustaría compartirla contigo. Me muestra y ebseña que aun a pesar de todo lo dificil o complicado y que aunque muchas veces crea que stoy solo, Él tiene un propósito aun en las situaciones difíciles. Espero que te guste.",
+    linkUrl: "https://open.spotify.com/intl-es/track/00dndRbe3zflL9N1zJlRbJ?si=0d0d061444ff42b9",
+    linkLabel:"Abrir en Spotify",
   },
   {
     id: 15,
