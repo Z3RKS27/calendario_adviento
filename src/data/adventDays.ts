@@ -12,6 +12,10 @@ export interface AdventDay {
   imageUrl?: string;
   linkUrl?: string;
   linkLabel?: string;
+  letterButtonLabel?: string;
+  letterTitle?: string;
+  letterImageUrl?: string;
+  letterBody?: string;
 }
 
 export const WHATSAPP_NUMBER = "5219687443862";
@@ -85,7 +89,7 @@ export const ADVENT_DAYS: AdventDay[] = [
       "Hoy es el segundo domingo de Adviento. El nacimiento de Jesús fue el destello de paz que atravesó las tinieblas y nosotros esperamos el regreso de Cristo para que su paz reine en todo el mundo. Está canción me recuerda que aún en medio de las dificultades y que quizás muchas veces pueda llegar a pensar que estoy solo, Dios siempre está allí conmigo, me da de su paz y su gran amor. Dios te bendiga.",
     quote: "Gloria a Dios en las alturas, y en la tierra paz a los que gozan de su buena voluntad. — Lucas 2:14",
     linkUrl: "https://open.spotify.com/intl-es/track/4kCC6cVfKMdpb9YkRVDl1S?si=4bf1cc654b844aea",
-    linkLabel: "Abrir en Spotify"
+    linkLabel: "Abrir en Spotify",
   },
   {
     id: 7,
@@ -198,31 +202,31 @@ export const ADVENT_DAYS: AdventDay[] = [
     id: 17,
     day: 17,
     date: "2026-12-17",
-    title: "Mirando este 2026",
+    title: "Aprender juntos",
     tag: "Pregunta",
     stamp: "cream-red",
     message:
-      "¿Cuál ha sido uno de tus momentos favoritos de este año y qué esperas para cerrar bien diciembre?",
+      "Hemos mirado dos capítulos de The Chosen, pero también me gustaría que pudieramos aprender juntos de la Biblia. Tu escoges el día y la hora.",
   },
   {
     id: 18,
     day: 18,
     date: "2026-12-18",
-    title: "Caminar sin prisas",
-    tag: "Gratitud",
+    title: "A una semana de Navidad",
+    tag: "Preparación",
     stamp: "crimson",
     message:
-      "Gracias por la honestidad, por las conversaciones reales y por ir paso a paso poniendo todo en manos de Dios.",
+      "A una semana de Navidad, el Adviento nos recuerda que debemos preparar nuestros corazones para recibir a Jesús.",
   },
   {
     id: 19,
     day: 19,
     date: "2026-12-19",
-    title: "Cara seria prohibida",
-    tag: "Reto del día",
+    title: "",
+    tag: "",
     stamp: "berry",
     message:
-      "Reto de hoy: mándame una foto haciendo tu cara más seria posible sin reírte.",
+      "",
   },
   {
     id: 20,
@@ -248,12 +252,12 @@ export const ADVENT_DAYS: AdventDay[] = [
     id: 22,
     day: 22,
     date: "2026-12-22",
-    title: "Vibra navideña",
+    title: "Son de Navidad",
     tag: "Música",
     stamp: "crimson",
     message:
       "Ya casi llega Navidad y quería dejarte esta canción para acompañar tus días antes de Nochebuena.",
-    linkUrl: "https://open.spotify.com/",
+    linkUrl: "https://open.spotify.com/intl-es/track/2oXDv3b3mVuGKvhr4R2mWA?si=a4e52f29ba414fa3",
     linkLabel: "Abrir en Spotify",
   },
   {
@@ -264,7 +268,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Carta corta",
     stamp: "berry",
     message:
-      "Eres la primera persona que realmente me gusta de verdad. Gracias por estos días, por tu cariño y por ser tan especial para mí.",
+      "",
   },
   {
     id: 24,
@@ -274,8 +278,10 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Gran Cierre",
     stamp: "crimson",
     message:
-      "Llegamos al 24. Que Dios bendiga tu vida, tu familia y cada paso que des. Mi mejor regalo de este cierre de año fue conocerte.",
+      "Llegamos al 24. La víspera de navidad. Hoy nos preparamos para el nacimiento de Jesús. \nQue Dios bendiga tu vida, tu familia y cada paso que des.",
     quote: "Que la paz de Dios guarde siempre tu corazón.",
+    linkUrl: "https://open.spotify.com/intl-es/track/3EoFH1vq4xAXpPKN9vlUbl?si=3bbe9a03ae4a4743",
+    linkLabel: "Abrir en Spotify",
   },
   {
     id: 25,
@@ -285,8 +291,13 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Gran Cierre",
     stamp: "berry",
     message:
-      "¡Feliz Navidad, Emi! Que esta celebración esté llena de amor, alegría y bendiciones.",
-    quote: "Que Dios te bendiga en este día tan especial y también a tu familia.",
+      "¡Feliz Navidad, Emi! Hoy celebramos el nacimiento de Jesús en esta tierra, pero tambien celebramos que Él ha nacido en nuestros corazones. \nQue esta celebración esté llena de amor, alegría y bendiciones. Que Dios te bendiga en este día tan especial y también a tu familia.",
+    quote: "Tengo un pequeño detalle para ti, espero que te guste.",
+    letterButtonLabel: "Abrir",
+    letterTitle: "Para ti, Emi",
+    letterImageUrl: "/carta-navidad-25.jpg",
+    letterBody:
+      "",
   },
   {
     id: 26,
@@ -296,7 +307,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Detalle",
     stamp: "crimson",
     message:
-      "Espero que hayas disfrutado mucho la Navidad con tu familia. Aquí sigo cerquita de ti en cada día que pasa.",
+      "Espero que hayas disfrutado mucho la Navidad con tu familia. ",
   },
   {
     id: 27,
@@ -306,17 +317,18 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Reflexión",
     stamp: "berry",
     message:
-      "En medio de las incertidumbres, quiero recordarte que Dios siempre está con nosotros y que cada día es una nueva oportunidad para crecer y encontrar paz.",
+      "Hoy es el último domingo del año y hasta aquí sé que Dios nos ha acompañado. He viso como has crecido en tu relación con Dios, como has aprendido a servirle con todo tu corazón. Espero que el día de hoy seas un intrumento allí en Arriaga en el momento de las alabanzas y que Dios te use para su gloria.",
   },
   {
     id: 28,
     day: 28,
     date: "2026-12-28",
-    title: "Un detalle para ti",
-    tag: "Sorpresa",
+    title: "Quiero orar por Ti",
+    tag: "Oración",
     stamp: "crimson",
     message:
-      "Quería darte un detalle especial para ti, espero que te guste.",
+      "El día de hoy quiero orar especialmente por Ti, siempre lo hago, pero me gustaria saber cuales son tus metas, planes, sueños, carrera, preocupaciones, miedos; pero especialemente para que Dios cumpla el propósito que tiene para tu vida.",
+    quote: "Mis planes para ustedes solamente yo los sé, y no son para su mal, sino para su bien. Voy a darles un futuro lleno de bienestar. Jeremías 29:11 (TLA).",
   },
   {
     id: 29,
@@ -326,7 +338,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Agradecimiento",
     stamp: "berry",
     message:
-      "Quiero expresarte mi agradecimiento por todo lo que has hecho por mí. Eres una persona increíble y me alegra tener la oportunidad de conocerte.",
+      "Quiero expresarte mi agradecimiento por todo lo que has hecho por mí. Tu apoyo en diferentes momentos, incluso cuando siento que ya no puedo. Gracias por siempre creer en mí y sobretodo , quizás no lo sabes y no te has dado cuenta, me has ayudado a crecer más en mi relación con Dios y porque me has aconsejado con respecto a mi llamado, me has escuchado y siempre tienes palabras de aliento para mí.",
   },
   {
     id: 30,
@@ -336,7 +348,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Deseo",
     stamp: "crimson",
     message:
-      "Quiero desearte lo mejor para este nuevo año. Que Dios te bendiga y te llene de amor y felicidad.",
+      "Estamos en las visperas para que termine este año. Y, personalmente, sólo puedo dar gracias a Dios por permitirme conocerte, como te escribi un dia, eres el regalo mas especial que me ha dado y que no sabia que podria llegar a recibir despues de tantas bendiciones que Él me ha dado. Doy gracias a Dios por ti, por tu vida, porque eres única y especial. Que Dios te bendiga a ti y a tu familia.",
   },
   {
     id: 31,
@@ -347,6 +359,8 @@ export const ADVENT_DAYS: AdventDay[] = [
     stamp: "crimson",
     message:
       "Como cerramos este año, quiero recordarte lo afortunado que me siento por tenerte en mi vida. Que Dios te bendiga en el nuevo año.",
+    linkUrl: "https://open.spotify.com/intl-es/track/6W5TTtmEbGF3AEc1nHLpjg?si=1aff63f361674480",
+    linkLabel: "Abrir en Spotify",
   },
   {
     id: 32,
@@ -356,7 +370,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Gran Cierre",
     stamp: "crimson",
     message:
-      "¡Feliz Año Nuevo, Emi! Que este nuevo año esté lleno de oportunidades, alegrías y bendiciones.",
+      "¡Feliz Año Nuevo, Emi! \nMi mayor anhelo es que este nuevo año sigas acercándote más a Dios, que sigas creciendo en tu relación con Él y cada día puedas ir descubriendo el propósito que tiene para tu vida. Que de acuerdo a su voluntad todos tus sueños, planes y metas se cumplan en su tiempo, y que sea un año lleno de bendiciones para ti y para tu familia.",
     quote: "Que Dios te acompañe en este nuevo año y te llene de paz y contento.",
   },
 ];
