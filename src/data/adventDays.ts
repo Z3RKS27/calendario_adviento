@@ -130,11 +130,11 @@ export const ADVENT_DAYS: AdventDay[] = [
     id: 10,
     day: 10,
     date: "2026-12-10",
-    title: "Plan a distancia",
-    tag: "Dinámica",
+    title: "Pregunta",
+    tag: "Interrogante",
     stamp: "crimson",
     message:
-      "Hoy nos toca ver la misma película o serie en la noche y comentarla juntos por mensaje o llamada.",
+      "Sabes esto no tiene mucho o nada que ver, pero siempre he querido preguntarte, ¿Qué fue lo primero que pensaste de mí cuando me conociste?",
   },
   {
     id: 11,
@@ -144,7 +144,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Detalle",
     stamp: "berry",
     message:
-      "1) Tu sonrisa cuando algo te causa gracia.\n2) Lo auténtica que eres.\n3) Cómo logras que el tiempo pase volando cuando platicamos.",
+      "Hay muchas cosas de ti que me gustan, pero hoy quiero mencionarte 3:\n1) La forma en que sirves a Dios \n2) Tu sonrisa \n3) Tu forma única y auténtica de ser.",
   },
   {
     id: 12,
@@ -160,21 +160,24 @@ export const ADVENT_DAYS: AdventDay[] = [
     id: 13,
     day: 13,
     date: "2026-12-13",
-    title: "Audio de 20 segundos",
-    tag: "Reto del día",
+    title: "Domingo de Adviento",
+    tag: "Domingo",
     stamp: "cream-red",
     message:
-      "Reto de hoy: mándame una nota de voz de 20 segundos contándome qué fue lo mejor de tu semana.",
+      "Hoy es el tercer domingo de Adviento, y hoy en el Adviento se habla del gozo de saber que Jesús vino por nosotros.",
+    quote: "Regocijaos siempre en el Señor. — Filipenses 4:4",
   },
   {
     id: 14,
     day: 14,
     date: "2026-12-14",
-    title: "Vale especial #2",
-    tag: "Cupón",
+    title: "Canción Especial",
+    tag: "Música",
     stamp: "crimson",
     message:
-      "Vale por elegir tú el plan completo de nuestra próxima salida. Hoy tú decides.",
+      "Esta canción es una de mis favoritas y me gustaría compartirla contigo. Me muestra y ebseña que aun a pesar de todo lo dificil o complicado y que aunque muchas veces crea que stoy solo, Él tiene un propósito aun en las situaciones difíciles. Espero que te guste.",
+    linkUrl: "https://open.spotify.com/intl-es/track/00dndRbe3zflL9N1zJlRbJ?si=0d0d061444ff42b9",
+    linkLabel:"Abrir en Spotify",
   },
   {
     id: 15,
