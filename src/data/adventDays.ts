@@ -219,7 +219,8 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Preparación",
     stamp: "crimson",
     message:
-      "A una semana de Navidad, el Adviento nos recuerda que debemos preparar nuestros corazones para recibir a Jesús.",
+      "A una semana de Navidad, el Adviento nos recuerda que debemos preparar nuestros corazones para recibir a Jesús. \nHe estado leyendo el libro de Lucas, siguiendo toda la vida de Jesús; el capitulo de hoy es el 18, y algo que me enseña es que para poder preparar mi corazón es que no solo basta con saber o conocer cosas sobre la Biblia, o sobre Él, sino que lo que el mas quiere es que estemos dispuestos a dejar todo por seguirlo. Hoy empieza o empezó el Explore, y yo sé que en Ti hay un llamado muy especial y espero que este campamento pueda ayudarte para que puedas descubrirlo plenamente.",
+      quote: "Lo que es imposible para los hombres, es posible para Dios. Lucas 18:27",
   },
   {
     id: 19,
@@ -235,21 +236,22 @@ export const ADVENT_DAYS: AdventDay[] = [
     id: 20,
     day: 20,
     date: "2026-12-20",
-    title: "Vale especial #3",
-    tag: "Cupón",
+    title: "Domingo de adviento",
+    tag: "Adviento",
     stamp: "rose",
     message:
-      "Vale por una tarde de plática larga acompañada de tus dulces o antojos favoritos.",
+      "Hoy es el último domingo de adviento, y hoy el énfasis es el amor. Y algo que me gustó que escuché es que Dios me muestra su amor, y a todos, y es visible en todo lo que tenemos porque todo es provisto de Él, pero la muestra más grande de su amor es que envió a su Hijo a nacer en este mundo",
   },
   {
     id: 21,
     day: 21,
     date: "2026-12-21",
-    title: "Un momento clave",
+    title: "Cuenta Regresiva",
     tag: "Recuerdo",
     stamp: "cream-red",
     message:
-      "Mirando atrás, qué bueno que decidimos hablar claro y volver a darnos la oportunidad de seguir conociéndonos.",
+      "Son los últimos días antes de navidad, y me gustaría decirte es que esta semana pueda ser una semana muy bendecida y llena de amor.",
+    quote:"Porque un niño nos es nacido, hijo nos es dado, y el principado sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz. Isaías 9:6",
   },
   {
     id: 22,
@@ -268,10 +270,10 @@ export const ADVENT_DAYS: AdventDay[] = [
     day: 23,
     date: "2026-12-23",
     title: "A un paso de Navidad",
-    tag: "Carta corta",
+    tag: "",
     stamp: "berry",
     message:
-      "",
+      "Mañana es Noche Buena. En estas fechas me gustaría poder estar contigo pero creeme que lo que me hace aún más feliz es que ahora puedes celebrar la Navidad sabiedo el verdadero propósito de ella, asi que espero que hoy sea un día para poder preparar completamente tu corazón. Y también espero que en Noche Buen y en Navidad puedas celebrar con tu familia con amor y armonía. Dios te bendiga.",
   },
   {
     id: 24,
@@ -294,13 +296,13 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Gran Cierre",
     stamp: "berry",
     message:
-      "¡Feliz Navidad, Emi! Hoy celebramos el nacimiento de Jesús en esta tierra, pero tambien celebramos que Él ha nacido en nuestros corazones. \nQue esta celebración esté llena de amor, alegría y bendiciones. Que Dios te bendiga en este día tan especial y también a tu familia.",
+      "¡Feliz Navidad, Emi! Hoy celebramos el nacimiento de Jesús en esta tierra, pero tambien celebramos que Él ha nacido en nuestros corazones.",
     quote: "Tengo un pequeño detalle para ti, espero que te guste.",
     letterButtonLabel: "Abrir",
     letterTitle: "Para ti, Emi",
     letterImageUrl: "/carta-navidad-25.jpg",
     letterBody:
-      "",
+      "Hoy es Navidad y queria escribirte esto, no es lo mismo que escribirtelo a mano pero lo hice con todo mi cariño. \n",
   },
   {
     id: 26,
@@ -310,7 +312,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Detalle",
     stamp: "crimson",
     message:
-      "Espero que hayas disfrutado mucho la Navidad con tu familia. ",
+      "Espero que hayas disfrutado mucho la Navidad con tu familia que haya sido un tiempo de convivencia.",
   },
   {
     id: 27,
@@ -361,7 +363,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Reflexión",
     stamp: "crimson",
     message:
-      "Como cerramos este año, quiero recordarte lo afortunado que me siento por tenerte en mi vida. Que Dios te bendiga en el nuevo año.",
+      "Como cerramos este año, me gustaría que escuches esta canción que refleja lo bueno y fiel que Dios es y que realmente ha sido contigo este año. Que Dios te bendiga en este nuevo año que ya está a punto de comenzar.",
     linkUrl: "https://open.spotify.com/intl-es/track/6W5TTtmEbGF3AEc1nHLpjg?si=1aff63f361674480",
     linkLabel: "Abrir en Spotify",
   },
@@ -373,7 +375,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     tag: "Gran Cierre",
     stamp: "crimson",
     message:
-      "¡Feliz Año Nuevo, Emi! \nMi mayor anhelo es que este nuevo año sigas acercándote más a Dios, que sigas creciendo en tu relación con Él y cada día puedas ir descubriendo el propósito que tiene para tu vida. Que de acuerdo a su voluntad todos tus sueños, planes y metas se cumplan en su tiempo, y que sea un año lleno de bendiciones para ti y para tu familia.",
-    quote: "Que Dios te acompañe en este nuevo año y te llene de paz y contento.",
+      "¡Feliz Año Nuevo, Emi! \nMi mayor anhelo es que este nuevo año sigas acercándote más a Dios, que sigas creciendo en tu relación con Él y cada día puedas ir descubriendo el propósito que tiene para tu vida. Que de acuerdo a su voluntad todos tus sueños, planes y metas se cumplan en su tiempo, y que sea un año lleno de bendiciones para ti y para tu familia. Y también, no te lo voy a negar, que en este nuevo año podamos conocernos y acercarnos más, y saber que siempre puedes contar conmigo para lo que necesites.",
+    quote: "Te quiero mucho, que Dios te acompañe en este nuevo año y te llene de paz y contento.",
   },
 ];
