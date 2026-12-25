@@ -302,7 +302,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     letterTitle: "Para ti, Emi",
     letterImageUrl: "/foto.jpeg",
     letterBody:
-      "Hoy es Navidad y queria escribirte esto, no es lo mismo que escribirtelo a mano pero lo hago con mucho cariño. \nSolo quería desearte una Feliz Navidad, espero que sea un día lleno de bendiciones y del amor de Dios en tu vida. Y también queria darte este regalo, es una foto que me lleva a muchos recuerdos, y recuerdo todo ese día fue de los más bonitos estando contigo pero sobretodo escuchando y aprendiendo de la Palabra de Dios. \nLo último que puedo decir es que te quiero mucho y te deseo una Feliz Navidad y que Dios te bendiga",
+      "Hoy es Navidad y queria escribirte esto, no es lo mismo que escribirtelo a mano pero lo hago con mucho cariño. \nSolo quería desearte una Feliz Navidad, espero que sea un día lleno de bendiciones y del amor de Dios en tu vida. Y también queria darte este regalo, es una foto que me lleva a muchos recuerdos, y recuerdo todo ese día fue de los más bonitos estando contigo pero sobretodo escuchando y aprendiendo de la Palabra de Dios. \nLo último que puedo decir es que te quiero mucho y que eres una persona muy especial para mí. Te deseo una Feliz Navidad y que Dios te bendiga",
   },
   {
     id: 26,
