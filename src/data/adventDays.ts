@@ -291,7 +291,7 @@ export const ADVENT_DAYS: AdventDay[] = [
   {
     id: 25,
     day: 25,
-    date: "2026-12-25",
+    date: "2026-12-24",
     title: "¡Feliz Navidad, Emi!",
     tag: "Gran Cierre",
     stamp: "berry",
@@ -300,9 +300,9 @@ export const ADVENT_DAYS: AdventDay[] = [
     quote: "Tengo un pequeño detalle para ti, espero que te guste.",
     letterButtonLabel: "Abrir",
     letterTitle: "Para ti, Emi",
-    letterImageUrl: "/carta-navidad-25.jpg",
+    letterImageUrl: "/foto.jpeg",
     letterBody:
-      "Hoy es Navidad y queria escribirte esto, no es lo mismo que escribirtelo a mano pero lo hice con todo mi cariño. \n",
+      "Hoy es Navidad y queria escribirte esto, no es lo mismo que escribirtelo a mano pero lo hago con mucho cariño. \nSolo quería desearte una Feliz Navidad, espero que sea un día lleno de bendiciones y del amor de Dios en tu vida. Y también queria darte este regalo, es una foto que me lleva a muchos recuerdos, y recuerdo todo ese día fue de los más bonitos estando contigo pero sobretodo escuchando y aprendiendo de la Palabra de Dios. \nLo último que puedo decir es que te quiero mucho y te deseo una Feliz Navidad y que Dios te bendiga",
   },
   {
     id: 26,

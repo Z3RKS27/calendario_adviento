@@ -9,6 +9,7 @@ import {
   MessageCircle,
   ChevronRight,
   CalendarHeart,
+  MailOpen,
 } from "lucide-react";
 import {
   ADVENT_DAYS,
@@ -254,6 +255,8 @@ export default function App() {
     return saved ? JSON.parse(saved) : [];
   });
   const [selectedDay, setSelectedDay] = useState<AdventDay | null>(null);
+  const [isLetterOpen, setIsLetterOpen] = useState(false);
+  const [letterImageError, setLetterImageError] = useState(false);
 
   useEffect(() => {
     const fetchRealDate = async () => {
@@ -300,7 +303,15 @@ export default function App() {
       });
     }
 
+    setIsLetterOpen(false);
+    setLetterImageError(false);
     setSelectedDay(item);
+  };
+
+  const handleCloseDayModal = () => {
+    setIsLetterOpen(false);
+    setLetterImageError(false);
+    setSelectedDay(null);
   };
 
   const getWhatsAppUrl = (item: AdventDay) => {
@@ -311,6 +322,11 @@ export default function App() {
   };
 
   const spotifyEmbedUrl = getSpotifyEmbedUrl(selectedDay?.linkUrl);
+  const hasLetter = Boolean(
+    selectedDay?.letterBody ||
+      selectedDay?.letterImageUrl ||
+      selectedDay?.letterButtonLabel
+  );
 
   return (
     <div className="christmas-green-bg min-h-screen text-[#fff9f2] py-6 md:py-10 px-4 md:px-8">
@@ -466,7 +482,7 @@ export default function App() {
       {selectedDay && (
         <div
           className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/65 backdrop-blur-xs p-0 sm:p-4"
-          onClick={() => setSelectedDay(null)}
+          onClick={handleCloseDayModal}
         >
           <div
             className="bg-[#fffaf2] text-[#1b3b2c] border-t-2 sm:border-2 border-[#e9c46a] rounded-t-3xl sm:rounded-3xl max-w-md w-full p-6 shadow-2xl relative max-h-[88vh] overflow-y-auto"
@@ -474,9 +490,9 @@ export default function App() {
           >
             <button
               type="button"
-              onClick={() => setSelectedDay(null)}
+              onClick={handleCloseDayModal}
               aria-label="Cerrar"
-              className="absolute top-4 right-4 p-2 rounded-full text-[#1b4332]/70 hover:text-[#1b4332] hover:bg-[#1b4332]/10"
+              className="absolute top-4 right-4 p-2 rounded-full text-[#1b4332]/70 hover:text-[#1b4332] hover:bg-[#1b4332]/10 cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -530,6 +546,20 @@ export default function App() {
             )}
 
             <div className="mt-6 flex flex-col gap-2.5">
+              {hasLetter && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setLetterImageError(false);
+                    setIsLetterOpen(true);
+                  }}
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#f4b942] hover:bg-[#e5aa32] text-[#2b070c] text-sm font-bold flex items-center justify-center gap-2 transition cursor-pointer"
+                >
+                  <MailOpen className="w-4 h-4" />
+                  {selectedDay.letterButtonLabel || "Abrir"}
+                </button>
+              )}
+
               {selectedDay.linkUrl && (
                 <a
                   href={selectedDay.linkUrl}
@@ -552,6 +582,51 @@ export default function App() {
                 Responder
               </a>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Modal de carta y foto (Día 25) */}
+      {selectedDay && isLetterOpen && hasLetter && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-black/75 backdrop-blur-xs p-4"
+          onClick={() => setIsLetterOpen(false)}
+        >
+          <div
+            className="bg-[#fffaf2] text-[#1b3b2c] border-2 border-[#e9c46a] rounded-3xl max-w-md w-full p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setIsLetterOpen(false)}
+              aria-label="Cerrar carta"
+              className="absolute top-4 right-4 p-2 rounded-full text-[#1b4332]/70 hover:text-[#1b4332] hover:bg-[#1b4332]/10 cursor-pointer"
+            >
+              <X className="w-5 h-5" />
+            </button>
+
+            <h3 className="font-editorial text-2xl font-bold text-[#8f1422] mb-3 pr-8">
+              {selectedDay.letterTitle || "Para ti, Emi"}
+            </h3>
+
+            {selectedDay.letterImageUrl && !letterImageError && (
+              <img
+                src={selectedDay.letterImageUrl}
+                alt={selectedDay.letterTitle || "Foto de Navidad"}
+                onError={() => setLetterImageError(true)}
+                className="w-full max-h-[55vh] object-contain rounded-2xl mb-4 border border-[#e9c46a]/60"
+              />
+            )}
+
+            {selectedDay.letterImageUrl && letterImageError && (
+              <div className="mb-4 p-3 rounded-2xl bg-[#f3e5c8]/80 border border-[#e9c46a]/70 text-xs text-[#8f1422]">
+                No se encontró la imagen en <code>public{selectedDay.letterImageUrl}</code>. Verifica el nombre o extensión del archivo.
+              </div>
+            )}
+
+            <p className="text-[#1b3b2c] leading-relaxed text-sm md:text-base whitespace-pre-line">
+              {selectedDay.letterBody || ""}
+            </p>
           </div>
         </div>
       )}
