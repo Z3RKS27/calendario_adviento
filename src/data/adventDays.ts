@@ -291,7 +291,7 @@ export const ADVENT_DAYS: AdventDay[] = [
   {
     id: 25,
     day: 25,
-    date: "2026-12-24",
+    date: "2026-12-25",
     title: "¡Feliz Navidad, Emi!",
     tag: "Gran Cierre",
     stamp: "berry",
